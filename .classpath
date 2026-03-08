@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="MK Ass3/src"/>
+	<classpathentry kind="lib" path="MK Ass3/lib/jsch-0.1.55.jar"/>
+	<classpathentry kind="lib" path="MK Ass3/lib/SwiftBotAPI-5.1.0.jar"/>
+	<classpathentry kind="lib" path="MK Ass3/Main_Menu.jar"/>
+	<classpathentry kind="output" path="MK Ass3/bin"/>
+</classpath>
